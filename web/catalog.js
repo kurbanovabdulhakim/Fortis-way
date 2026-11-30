@@ -1,5 +1,5 @@
 window.FORTIS_CATALOG_DATA = {
-  "updated_at": "2026-11-30 11:15:02",
+  "updated_at": "2026-11-30 11:18:34",
   "stats": {
     "total_items": 150,
     "total_bytes": 4265759,
@@ -1347,6 +1347,31 @@ window.FORTIS_CATALOG_DATA = {
     }
   ],
   "ati_loads": [
+    {
+      "ati_id": "JKY36148",
+      "category": "Турция / Иран / Польша",
+      "direction": "Импорт (в РУз)",
+      "from_location": "Бурса (Турция)",
+      "to_location": "Ташкент",
+      "distance_km": 4975,
+      "cargo_name": "Мясо курицы",
+      "weight_t": 22.0,
+      "volume_m3": 86.0,
+      "truck_type": "фура-реф",
+      "trucks_count": 1,
+      "temp_regime": "-18°C",
+      "tnved_code": "0207",
+      "documents_req": "Дополнительных документов не требуется",
+      "loading_date": "2026-11-30 — 2026-12-01",
+      "added_at": "2026-11-27 09:55",
+      "days_on_site": 3.1,
+      "days_remaining_10d": 6.9,
+      "rate_info": "820 000 RUB (без торга)",
+      "payment_terms": "Нал / без НДС, оплата на выгрузке | ВЕРНЫЙ ПУТЬ ООО +79619905350",
+      "is_direct": 0,
+      "ati_url": "https://loads.ati.su/#?loadId=JKY36148",
+      "is_selected": 1
+    },
     {
       "ati_id": "18e796f5-c035-4cfa-83a2-f027a558af1c",
       "category": "Турция / Иран / Польша",
