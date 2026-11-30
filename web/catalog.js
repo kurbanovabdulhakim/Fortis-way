@@ -1,5 +1,5 @@
 window.FORTIS_CATALOG_DATA = {
-  "updated_at": "2026-11-30 11:18:34",
+  "updated_at": "2026-11-30 11:37:52",
   "stats": {
     "total_items": 150,
     "total_bytes": 4265759,
@@ -1348,6 +1348,31 @@ window.FORTIS_CATALOG_DATA = {
   ],
   "ati_loads": [
     {
+      "ati_id": "SHM31337",
+      "category": "Турция / Иран / Польша",
+      "direction": "Импорт (в РУз)",
+      "from_location": "Мерсин (Турция)",
+      "to_location": "Ташкент",
+      "distance_km": 4100,
+      "cargo_name": "Продукты питания",
+      "weight_t": 22.0,
+      "volume_m3": 0.0,
+      "truck_type": "фура-реф",
+      "trucks_count": 1,
+      "temp_regime": "",
+      "tnved_code": "2106",
+      "documents_req": "Дополнительных документов не требуется",
+      "loading_date": "Постоянно по раб.дням",
+      "added_at": "2026-11-30 11:30",
+      "days_on_site": 0.1,
+      "days_remaining_10d": 9.9,
+      "rate_info": "Запрос ставки",
+      "payment_terms": "Наличные, безнал с НДС / без НДС",
+      "is_direct": 0,
+      "ati_url": "https://loads.ati.su/#?loadId=SHM31337",
+      "is_selected": 1
+    },
+    {
       "ati_id": "JKY36148",
       "category": "Турция / Иран / Польша",
       "direction": "Импорт (в РУз)",
@@ -1417,9 +1442,9 @@ window.FORTIS_CATALOG_DATA = {
       "days_on_site": 4.7,
       "days_remaining_10d": 5.3,
       "rate_info": "Запрос ставки",
-      "payment_terms": "Прямой заказчик",
+      "payment_terms": "Наличные / безнал без НДС, прям.дог., оплата комби | ИП Убровка О.В. +375296078950",
       "is_direct": 1,
-      "ati_url": "https://loads.ati.su/#?loadId=c5ab226a-e05c-4619-aa7b-c31a8febbcfc",
+      "ati_url": "https://loads.ati.su/#?loadId=YUJ2299",
       "is_selected": 1
     },
     {
@@ -1542,9 +1567,9 @@ window.FORTIS_CATALOG_DATA = {
       "days_on_site": 6.7,
       "days_remaining_10d": 3.3,
       "rate_info": "Запрос ставки",
-      "payment_terms": "Оплата 1 дн.",
+      "payment_terms": "Наличные через 1 б/д (Иран/РФ с пломбой) | Зияев Диёр +998917770311",
       "is_direct": 0,
-      "ati_url": "https://loads.ati.su/#?loadId=8c3c61e0-c476-45a8-8e57-211dc8a90206",
+      "ati_url": "https://loads.ati.su/#?loadId=CDV1212",
       "is_selected": 1
     },
     {
