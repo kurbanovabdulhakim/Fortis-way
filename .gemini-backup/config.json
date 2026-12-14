@@ -1,0 +1,160 @@
+{
+  "plugins": {
+    "android-cli-plugin": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/android-cli-plugin",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.0.16625370"
+      }
+    },
+    "chemistry": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/chemistry",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.0.0"
+      }
+    },
+    "chrome-devtools-plugin": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/chrome-devtools-plugin",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.10.1"
+      }
+    },
+    "data-agent-kit-plugin": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/data-agent-kit-plugin",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.2.0"
+      }
+    },
+    "firebase": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/firebase",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.0.3"
+      }
+    },
+    "flutter": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/flutter",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.0.7"
+      }
+    },
+    "gemini-api": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/gemini-api",
+        "marketplace": "antigravity-plugins-official",
+        "version": "2.5.0"
+      }
+    },
+    "genomics": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/genomics",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.0.0"
+      }
+    },
+    "google-antigravity-sdk": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/google-antigravity-sdk",
+        "marketplace": "antigravity-plugins-official",
+        "version": "0.0.9"
+      }
+    },
+    "google_maps_platform": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/google_maps_platform",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.0.0"
+      }
+    },
+    "modern-web-guidance-plugin": {
+      "installProvenance": {
+        "installedAt": "2026-12-01T06:53:13.807315600Z"
+      },
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/modern-web-guidance-plugin",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.0.3"
+      }
+    },
+    "science-overview": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/science-overview",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.0.0"
+      }
+    },
+    "scientific-literature": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/scientific-literature",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.0.0"
+      }
+    },
+    "structural-biology": {
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/structural-biology",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.0.0"
+      }
+    }
+  },
+  "sidecars": {
+    "android-cli-plugin/compose-preview": {
+      "projectId": "b81b9854-327f-4e20-b218-2091c0cce96a",
+      "schemaVersion": 1
+    },
+    "android-cli-plugin/device-hub": {
+      "projectId": "9842415d-03a5-4266-8b4c-762a971c861b",
+      "schemaVersion": 1
+    },
+    "structural-biology/biomolecular_structure_viewer": {
+      "projectId": "01602fc2-c7f6-411b-9c3a-ecafa0a5e905",
+      "schemaVersion": 1
+    },
+    "swarm/swarm_board": {
+      "projectId": "d264309f-6b7b-440a-acbe-68650376329b",
+      "resolvedPermissions": {},
+      "schemaVersion": 1
+    }
+  },
+  "userSettings": {
+    "artifactReviewMode": "ARTIFACT_REVIEW_MODE_TURBO",
+    "autoExecutionPolicy": "CASCADE_COMMANDS_AUTO_EXECUTION_EAGER",
+    "browserJsExecutionPolicy": "BROWSER_JS_EXECUTION_POLICY_TURBO",
+    "globalPermissionGrants": {
+      "allow": [
+        "execute_url(localhost)",
+        "read_url(goldenpages.uz)",
+        "execute_url(docs.google.com)",
+        "read_url(docs.google.com)",
+        "read_url(github.com)",
+        "read_url(dear-poison-hiars.ship.place)",
+        "read_url(unity-trans.uz)",
+        "read_url(gem-silence-ancz0.ship.place)",
+        "read_url(coffee-freeze-6d5y7.ship.place)",
+        "write_file(C:\\Users\\user\\.gemini\\config\\skills\\frontend-design\\SKILL.md)",
+        "write_file(C:\\Users\\user\\.gemini\\config\\skills\\frontend-ui-engineering\\SKILL.md)",
+        "write_file(C:\\Users\\user\\.gemini\\config\\skills\\web-performance-optimization\\SKILL.md)",
+        "write_file(C:\\Users\\user\\.gemini\\config\\skills\\ui-ux-pro-max\\SKILL.md)",
+        "execute_url(dear-poison-hiars.ship.place)",
+        "execute_url(gem-silence-ancz0.ship.place)",
+        "execute_url(mirage-hardhat-ki4y2.ship.place)",
+        "read_url(unity-trans.ru)",
+        "read_url(commons.wikimedia.org)",
+        "read_url(mixkit.co)",
+        "read_url(fortisway.uz)",
+        "execute_url(127.0.0.1)",
+        "execute_url(kurbanovabdulhakim.github.io)",
+        "execute_url(fortisway.uz)",
+        "execute_url(extensions)"
+      ]
+    },
+    "permissionGrantsV2Migrated": true,
+    "remoteControlHostname": "win-pno29drhbd2-astral-sol",
+    "sandboxEnabledAtV2Migration": false
+  }
+}

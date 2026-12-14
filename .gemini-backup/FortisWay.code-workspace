@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"name": "FortisWay Logistics",
+			"path": "C:\\Users\\user\\GitHub\\fortisway"
+		},
+		{
+			"name": "Fortis-way (Master DB & Storage)",
+			"path": "C:\\Users\\user\\Fortis-way"
+		},
+		{
+			"name": "Git Hub (Drafts)",
+			"path": "../../../../Program Files/Git Hub"
+		}
+	],
+	"settings": {
+		"files.exclude": {
+			"**/.git": true,
+			"**/.DS_Store": true
+		}
+	}
+}
