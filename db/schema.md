@@ -30,6 +30,7 @@ related:
 | `plan_fact` | Daily task and operational journal (Oct–Nov 2026) | `План_факт_*.xlsx` | 36 |
 | `documents_registry` | Index of presentations, commercial proposals, contracts | File scanner (`documents/`) | 47 |
 | `company_knowledge` | Requisites, manager profiles, vehicle specs, rules | Corporate guidelines | 7 |
+| `cargo_leads` | Processed import/export cargo leads related to Uzbekistan | Manager intake | 4 |
 | `fts_index` | FTS5 full-text search index across all entities | Dynamic index | 571 |
 
 ---
@@ -103,7 +104,24 @@ related:
 - `value_text` TEXT NOT NULL — Main value string
 - `details_json` TEXT — Additional JSON attributes
 
-### G. `fts_index` (Virtual FTS5)
+### G. `cargo_leads`
+- `id` INTEGER PRIMARY KEY AUTOINCREMENT
+- `created_at` TEXT — Timestamp (`YYYY-MM-DD HH:MM:SS`)
+- `direction` TEXT — `Экспорт` or `Импорт`
+- `route` TEXT — Route (`Откуда — Куда`)
+- `vehicle_type` TEXT — Required vehicle / axle config
+- `cargo_name` TEXT — Cargo description
+- `volume` TEXT — Volume (`м³`)
+- `weight` TEXT — Weight (`т`)
+- `units_count` TEXT — Number of vehicles
+- `rate` REAL — Target or carrier rate
+- `currency` TEXT — Currency (`USD`, `UZS`, etc.)
+- `payment_terms` TEXT — Payment terms
+- `loading_status` TEXT — Readiness (`готово`, etc.)
+- `notes` TEXT — Customs / additional notes
+- `status` TEXT — Lead status (`Активный лид`)
+
+### H. `fts_index` (Virtual FTS5)
 - `entity_type` TEXT — Category (`client`, `exhibition_lead`, `tariff`, `plan_fact`, `document`, `knowledge`)
 - `entity_id` UNINDEXED INTEGER — Foreign key to originating table
 - `title` TEXT — Searchable title

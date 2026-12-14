@@ -97,6 +97,14 @@ class TelegramClient:
             payload["caption"] = caption
         return self._call_api("copyMessage", payload=payload, timeout=30.0)
 
+    def delete_message(self, chat_id: int | str, message_id: int) -> dict:
+        """Deletes a message from chat (cleans up user sent data or bot notification)."""
+        payload = {
+            "chat_id": chat_id,
+            "message_id": message_id
+        }
+        return self._call_api("deleteMessage", payload=payload, timeout=10.0)
+
     def set_menu_button(self, web_app_url: str = "", chat_id: int | str = None, text: str = "Каталог 📚") -> dict:
         """Configures the persistent menu/WebApp button in the bottom-left corner."""
         payload = {}

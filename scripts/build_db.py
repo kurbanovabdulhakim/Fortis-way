@@ -477,6 +477,82 @@ def import_company_knowledge(conn):
     conn.commit()
     print("Imported company knowledge & profile")
 
+def import_translogistica_cards(conn):
+    excel_path = DOCS_DIR / "Базы_клиентов_и_выставки" / "Baza_Kontaktov_TransLogistica_2026.xlsx"
+    if not excel_path.exists():
+        print(f"File not found: {excel_path}")
+        return
+
+    cursor = conn.cursor()
+    wb = openpyxl.load_workbook(excel_path, data_only=False)
+    ws = wb['Визитки_TransLogistica_2026']
+
+    inserted_count = 0
+    fts_rows = []
+
+    for r in range(5, 25):
+        num = ws.cell(r, 1).value
+        company = str(ws.cell(r, 2).value or "").strip()
+        contact = str(ws.cell(r, 3).value or "").strip()
+        position = str(ws.cell(r, 4).value or "").strip()
+        country = str(ws.cell(r, 5).value or "").strip()
+        scope = str(ws.cell(r, 6).value or "").strip()
+        mob = str(ws.cell(r, 7).value or "").strip()
+        mob2 = str(ws.cell(r, 8).value or "").strip()
+        work = str(ws.cell(r, 9).value or "").strip()
+        wa = str(ws.cell(r, 10).value or "").strip()
+        comms = str(ws.cell(r, 11).value or "").strip()
+        email = str(ws.cell(r, 12).value or "").strip()
+        website = str(ws.cell(r, 13).value or "").strip()
+        address = str(ws.cell(r, 14).value or "").strip()
+        status = str(ws.cell(r, 15).value or "").strip()
+
+        if not company:
+            continue
+
+        # Extract text from HYPERLINK formulas if present
+        def clean_val(v):
+            if v.startswith('=HYPERLINK('):
+                idx = v.find('", "')
+                if idx != -1:
+                    return v[idx + 4 : -2]
+            return v
+
+        clean_phones = [clean_val(p) for p in [mob, mob2, work] if p and p != "—"]
+        phone_str = "; ".join(clean_phones)
+        clean_email = clean_val(email) if email != "—" else ""
+        clean_website = clean_val(website) if website != "—" else ""
+
+        cursor.execute("""
+            INSERT INTO clients (name, position, company, phone, code, status, call_result, source, city, email, address)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        """, (
+            contact,
+            position,
+            company,
+            phone_str,
+            f"TL26-{int(num):02d}" if isinstance(num, (int, float)) else f"TL26-{r-4:02d}",
+            "Верифицирован по фото",
+            scope,
+            "Выставка TransLogistica Uzbekistan 2026",
+            country,
+            clean_email.replace('\n', '; '),
+            address
+        ))
+        cid = cursor.lastrowid
+        fts_rows.append((
+            "clients",
+            cid,
+            f"{company} ({contact})",
+            f"{contact} {company} {position} {phone_str} {clean_val(wa)} {comms} {scope} {country} {clean_email} {clean_website} {address}",
+            "клиент визитка перевозчик translogistica выставка 2026"
+        ))
+        inserted_count += 1
+
+    cursor.executemany("INSERT INTO fts_index (entity_type, entity_id, title, content, tags) VALUES (?, ?, ?, ?, ?)", fts_rows)
+    conn.commit()
+    print(f"Imported {inserted_count} verified carrier cards from TransLogistica 2026")
+
 def main():
     DB_PATH.parent.mkdir(parents=True, exist_ok=True)
     if DB_PATH.exists():
@@ -491,6 +567,7 @@ def main():
     import_plan_fact(conn)
     import_documents_registry(conn)
     import_company_knowledge(conn)
+    import_translogistica_cards(conn)
     conn.close()
     print(f"Successfully built {DB_PATH}!")
     if ALT_DB_PATH.resolve() != DB_PATH.resolve() and ALT_DB_PATH.parent.exists():

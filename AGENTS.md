@@ -56,11 +56,12 @@ When starting a new session or task in this repository:
   1. **Tier 1 (Telegram Cloud):** Instant backup of all files (up to 2,000 MB per file) into the private channel archive.
   2. **Tier 2 (GitHub Repository):** Versioned Markdown cards in `library/entries/` and `library/CATALOG.md`.
   3. **Tier 3 (Google Drive 5TB):** Full-resolution documents, photos, and videos organized into geographic directories (`Польша/`, `Нидерланды/`, `Узбекистан/`, `Китай/`).
-- **Capabilities:**
-  - Ingestion: Saves notes, files, photos, videos without hallucinating or modifying data.
-  - Geo-Isolation: Searches and filters strictly by destination country and shipment ID.
-  - Smartphone Analytics (`/stats`): Exact memory breakdown across videos, photos, CMRs, and countries.
-  - Mobile WebApp: Embedded catalog viewer for Telegram.
+- **Capabilities & Message Retention Protocol:**
+  - **User Ingestion (Auto-Clean):** When user sends bulk texts, photos, or documents, bot ingests into 3-tier storage, removes user's raw message from chat to keep it spotless, and sends a 1-3 line summary.
+  - **AI Agent Dispatches (Permanent Retention):** Whenever the AI agent sends curated data, leads, tariffs, or reports to the bot per user request, **THESE MESSAGES MUST NEVER BE DELETED**. They remain permanently in the Telegram chat so Abdulkhakim can quickly search and reference them on the phone.
+  - **Geo-Isolation:** Searches and filters strictly by destination country and shipment ID.
+  - **Smartphone Analytics (`/stats`):** Exact memory breakdown across videos, photos, CMRs, and countries.
+  - **Mobile WebApp:** Embedded catalog viewer for Telegram.
 
 
 ---

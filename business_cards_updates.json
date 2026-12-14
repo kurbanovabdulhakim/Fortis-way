@@ -1,0 +1,2316 @@
+[
+  {
+    "update_id": 296321850,
+    "message": {
+      "message_id": 363,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "hidden_user",
+        "sender_user_name": "Azizxon Yunusov",
+        "date": 1795089892
+      },
+      "forward_sender_name": "Azizxon Yunusov",
+      "forward_date": 1795089892,
+      "text": "клиент сам закрыл, говорит за 10.000$"
+    }
+  },
+  {
+    "update_id": 296321851,
+    "message": {
+      "message_id": 364,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "hidden_user",
+        "sender_user_name": "Azizxon Yunusov",
+        "date": 1795089936
+      },
+      "forward_sender_name": "Azizxon Yunusov",
+      "forward_date": 1795089936,
+      "document": {
+        "file_name": "26-YS-037 - MIRABAD SQUARE - LOT 1-2 - DRAFT CI AND PL.pdf",
+        "mime_type": "application/pdf",
+        "file_id": "BQACAgIAAxkBAAIBRWr_5ZFiSkpyWxzuiyhEi5PmXHY5AAJKowACp9n5S22Xz3ZsToTkPQQ",
+        "file_unique_id": "AgADSqMAAqfZ-Us",
+        "file_size": 143287
+      },
+      "caption": "Это проект коммерческого инвойса и упаковочного листа.\n\nИнформация, необходимая для организации отгрузки:\n\nНеобходимое количество транспорта: 5 грузовых автомобилей.\n\nОписание груза: Автоматизированная система мусоропроводов (Automated Garbage Chute System).\n\nКод ТН ВЭД (HS Code): 732690980019.\n\nВес: ориентировочно 5–6 тонн на каждый контейнер.\n\nАдрес погрузки:\nKAPELLA BACA İNŞAAT SAN. TİC. LTD. ŞTİ.\n29 Ekim Mah. 10002. Sk. No:16 Ulukent Sanayi Sitesi\nMenemen / İzmir, Türkiye.\n\nОтгрузка с ПН по ПТ (23 - 27 Ноября) - отгрузка по 1 ной фуре в день",
+      "caption_entities": [
+        {
+          "offset": 107,
+          "length": 34,
+          "type": "bold"
+        },
+        {
+          "offset": 167,
+          "length": 15,
+          "type": "bold"
+        },
+        {
+          "offset": 260,
+          "length": 21,
+          "type": "bold"
+        },
+        {
+          "offset": 297,
+          "length": 4,
+          "type": "bold"
+        },
+        {
+          "offset": 348,
+          "length": 15,
+          "type": "bold"
+        }
+      ]
+    }
+  },
+  {
+    "update_id": 296321852,
+    "message": {
+      "message_id": 365,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "hidden_user",
+        "sender_user_name": "Azizxon Yunusov",
+        "date": 1795089936
+      },
+      "forward_sender_name": "Azizxon Yunusov",
+      "forward_date": 1795089936,
+      "media_group_id": "14361251497069234",
+      "photo": [
+        {
+          "file_id": "AgACAgIAAxkBAAIBRmr_5ZLt8a_y3oiKbB_6q7MYtS1eAAIOGmsbp9n5S3-jucXGQewsAQADAgADcwADPQQ",
+          "file_unique_id": "AQADDhprG6fZ-Ut4",
+          "file_size": 1351,
+          "width": 67,
+          "height": 90
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBRmr_5ZLt8a_y3oiKbB_6q7MYtS1eAAIOGmsbp9n5S3-jucXGQewsAQADAgADbQADPQQ",
+          "file_unique_id": "AQADDhprG6fZ-Uty",
+          "file_size": 14791,
+          "width": 240,
+          "height": 320
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBRmr_5ZLt8a_y3oiKbB_6q7MYtS1eAAIOGmsbp9n5S3-jucXGQewsAQADAgADeAADPQQ",
+          "file_unique_id": "AQADDhprG6fZ-Ut9",
+          "file_size": 60522,
+          "width": 600,
+          "height": 800
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBRmr_5ZLt8a_y3oiKbB_6q7MYtS1eAAIOGmsbp9n5S3-jucXGQewsAQADAgADeQADPQQ",
+          "file_unique_id": "AQADDhprG6fZ-Ut-",
+          "file_size": 111717,
+          "width": 960,
+          "height": 1280
+        }
+      ],
+      "caption": "Примеры фотографий погрузки."
+    }
+  },
+  {
+    "update_id": 296321853,
+    "message": {
+      "message_id": 366,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "hidden_user",
+        "sender_user_name": "Azizxon Yunusov",
+        "date": 1795089936
+      },
+      "forward_sender_name": "Azizxon Yunusov",
+      "forward_date": 1795089936,
+      "media_group_id": "14361251497069234",
+      "photo": [
+        {
+          "file_id": "AgACAgIAAxkBAAIBR2r_5ZIa_wXWEb4unZOxy-RLYAEFAAIPGmsbp9n5S5Wl0QKdbvMqAQADAgADcwADPQQ",
+          "file_unique_id": "AQADDxprG6fZ-Ut4",
+          "file_size": 1453,
+          "width": 67,
+          "height": 90
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBR2r_5ZIa_wXWEb4unZOxy-RLYAEFAAIPGmsbp9n5S5Wl0QKdbvMqAQADAgADbQADPQQ",
+          "file_unique_id": "AQADDxprG6fZ-Uty",
+          "file_size": 19525,
+          "width": 240,
+          "height": 320
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBR2r_5ZIa_wXWEb4unZOxy-RLYAEFAAIPGmsbp9n5S5Wl0QKdbvMqAQADAgADeAADPQQ",
+          "file_unique_id": "AQADDxprG6fZ-Ut9",
+          "file_size": 78765,
+          "width": 600,
+          "height": 800
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBR2r_5ZIa_wXWEb4unZOxy-RLYAEFAAIPGmsbp9n5S5Wl0QKdbvMqAQADAgADeQADPQQ",
+          "file_unique_id": "AQADDxprG6fZ-Ut-",
+          "file_size": 139180,
+          "width": 960,
+          "height": 1280
+        }
+      ]
+    }
+  },
+  {
+    "update_id": 296321854,
+    "message": {
+      "message_id": 367,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "hidden_user",
+        "sender_user_name": "Azizxon Yunusov",
+        "date": 1795089936
+      },
+      "forward_sender_name": "Azizxon Yunusov",
+      "forward_date": 1795089936,
+      "media_group_id": "14361251497069234",
+      "photo": [
+        {
+          "file_id": "AgACAgIAAxkBAAIBSGr_5ZOpgEr8HEmTMZ0UleeBz85PAAIQGmsbp9n5S50vDObz0_BLAQADAgADcwADPQQ",
+          "file_unique_id": "AQADEBprG6fZ-Ut4",
+          "file_size": 1675,
+          "width": 67,
+          "height": 90
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBSGr_5ZOpgEr8HEmTMZ0UleeBz85PAAIQGmsbp9n5S50vDObz0_BLAQADAgADbQADPQQ",
+          "file_unique_id": "AQADEBprG6fZ-Uty",
+          "file_size": 20543,
+          "width": 240,
+          "height": 320
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBSGr_5ZOpgEr8HEmTMZ0UleeBz85PAAIQGmsbp9n5S50vDObz0_BLAQADAgADeAADPQQ",
+          "file_unique_id": "AQADEBprG6fZ-Ut9",
+          "file_size": 85182,
+          "width": 600,
+          "height": 800
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBSGr_5ZOpgEr8HEmTMZ0UleeBz85PAAIQGmsbp9n5S50vDObz0_BLAQADAgADeQADPQQ",
+          "file_unique_id": "AQADEBprG6fZ-Ut-",
+          "file_size": 159260,
+          "width": 960,
+          "height": 1280
+        }
+      ]
+    }
+  },
+  {
+    "update_id": 296321855,
+    "message": {
+      "message_id": 368,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "hidden_user",
+        "sender_user_name": "Azizxon Yunusov",
+        "date": 1795089936
+      },
+      "forward_sender_name": "Azizxon Yunusov",
+      "forward_date": 1795089936,
+      "media_group_id": "14361251497069234",
+      "photo": [
+        {
+          "file_id": "AgACAgIAAxkBAAIBSWr_5ZQ1G7fTzs3SiZdyGGWS8fWcAAIRGmsbp9n5S4-NAjGn1PnmAQADAgADcwADPQQ",
+          "file_unique_id": "AQADERprG6fZ-Ut4",
+          "file_size": 1657,
+          "width": 67,
+          "height": 90
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBSWr_5ZQ1G7fTzs3SiZdyGGWS8fWcAAIRGmsbp9n5S4-NAjGn1PnmAQADAgADbQADPQQ",
+          "file_unique_id": "AQADERprG6fZ-Uty",
+          "file_size": 25404,
+          "width": 240,
+          "height": 320
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBSWr_5ZQ1G7fTzs3SiZdyGGWS8fWcAAIRGmsbp9n5S4-NAjGn1PnmAQADAgADeAADPQQ",
+          "file_unique_id": "AQADERprG6fZ-Ut9",
+          "file_size": 106554,
+          "width": 600,
+          "height": 800
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBSWr_5ZQ1G7fTzs3SiZdyGGWS8fWcAAIRGmsbp9n5S4-NAjGn1PnmAQADAgADeQADPQQ",
+          "file_unique_id": "AQADERprG6fZ-Ut-",
+          "file_size": 193094,
+          "width": 960,
+          "height": 1280
+        }
+      ]
+    }
+  },
+  {
+    "update_id": 296321856,
+    "message": {
+      "message_id": 369,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "hidden_user",
+        "sender_user_name": "Azizxon Yunusov",
+        "date": 1795089936
+      },
+      "forward_sender_name": "Azizxon Yunusov",
+      "forward_date": 1795089936,
+      "media_group_id": "14361251497069234",
+      "photo": [
+        {
+          "file_id": "AgACAgIAAxkBAAIBSmr_5ZTRna8I--HgfO23daq1AAEeAwACEhprG6fZ-UsE_qAMf5fq7gEAAwIAA3MAAz0E",
+          "file_unique_id": "AQADEhprG6fZ-Ut4",
+          "file_size": 1705,
+          "width": 67,
+          "height": 90
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBSmr_5ZTRna8I--HgfO23daq1AAEeAwACEhprG6fZ-UsE_qAMf5fq7gEAAwIAA20AAz0E",
+          "file_unique_id": "AQADEhprG6fZ-Uty",
+          "file_size": 29680,
+          "width": 240,
+          "height": 320
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBSmr_5ZTRna8I--HgfO23daq1AAEeAwACEhprG6fZ-UsE_qAMf5fq7gEAAwIAA3gAAz0E",
+          "file_unique_id": "AQADEhprG6fZ-Ut9",
+          "file_size": 137411,
+          "width": 600,
+          "height": 800
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBSmr_5ZTRna8I--HgfO23daq1AAEeAwACEhprG6fZ-UsE_qAMf5fq7gEAAwIAA3kAAz0E",
+          "file_unique_id": "AQADEhprG6fZ-Ut-",
+          "file_size": 264318,
+          "width": 960,
+          "height": 1280
+        }
+      ]
+    }
+  },
+  {
+    "update_id": 296321857,
+    "message": {
+      "message_id": 370,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "hidden_user",
+        "sender_user_name": "Azizxon Yunusov",
+        "date": 1795089936
+      },
+      "forward_sender_name": "Azizxon Yunusov",
+      "forward_date": 1795089936,
+      "media_group_id": "14361251497069234",
+      "photo": [
+        {
+          "file_id": "AgACAgIAAxkBAAIBS2r_5ZUwZlkTdXPUis8zlWW5d6eOAAITGmsbp9n5S-KnuDbsJ0zjAQADAgADcwADPQQ",
+          "file_unique_id": "AQADExprG6fZ-Ut4",
+          "file_size": 1499,
+          "width": 67,
+          "height": 90
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBS2r_5ZUwZlkTdXPUis8zlWW5d6eOAAITGmsbp9n5S-KnuDbsJ0zjAQADAgADbQADPQQ",
+          "file_unique_id": "AQADExprG6fZ-Uty",
+          "file_size": 27321,
+          "width": 240,
+          "height": 320
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBS2r_5ZUwZlkTdXPUis8zlWW5d6eOAAITGmsbp9n5S-KnuDbsJ0zjAQADAgADeAADPQQ",
+          "file_unique_id": "AQADExprG6fZ-Ut9",
+          "file_size": 129502,
+          "width": 600,
+          "height": 800
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBS2r_5ZUwZlkTdXPUis8zlWW5d6eOAAITGmsbp9n5S-KnuDbsJ0zjAQADAgADeQADPQQ",
+          "file_unique_id": "AQADExprG6fZ-Ut-",
+          "file_size": 255278,
+          "width": 960,
+          "height": 1280
+        }
+      ]
+    }
+  },
+  {
+    "update_id": 296321858,
+    "message": {
+      "message_id": 371,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "hidden_user",
+        "sender_user_name": "Azizxon Yunusov",
+        "date": 1795089936
+      },
+      "forward_sender_name": "Azizxon Yunusov",
+      "forward_date": 1795089936,
+      "media_group_id": "14361251497069234",
+      "photo": [
+        {
+          "file_id": "AgACAgIAAxkBAAIBTGr_5ZbPqMsXH_XDNljWvBCsuFXVAAIUGmsbp9n5Sz2SKfOgDbTIAQADAgADcwADPQQ",
+          "file_unique_id": "AQADFBprG6fZ-Ut4",
+          "file_size": 1507,
+          "width": 67,
+          "height": 90
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBTGr_5ZbPqMsXH_XDNljWvBCsuFXVAAIUGmsbp9n5Sz2SKfOgDbTIAQADAgADbQADPQQ",
+          "file_unique_id": "AQADFBprG6fZ-Uty",
+          "file_size": 19292,
+          "width": 240,
+          "height": 320
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBTGr_5ZbPqMsXH_XDNljWvBCsuFXVAAIUGmsbp9n5Sz2SKfOgDbTIAQADAgADeAADPQQ",
+          "file_unique_id": "AQADFBprG6fZ-Ut9",
+          "file_size": 79272,
+          "width": 600,
+          "height": 800
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBTGr_5ZbPqMsXH_XDNljWvBCsuFXVAAIUGmsbp9n5Sz2SKfOgDbTIAQADAgADeQADPQQ",
+          "file_unique_id": "AQADFBprG6fZ-Ut-",
+          "file_size": 143136,
+          "width": 960,
+          "height": 1280
+        }
+      ]
+    }
+  },
+  {
+    "update_id": 296321859,
+    "message": {
+      "message_id": 372,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "hidden_user",
+        "sender_user_name": "Azizxon Yunusov",
+        "date": 1795089936
+      },
+      "forward_sender_name": "Azizxon Yunusov",
+      "forward_date": 1795089936,
+      "media_group_id": "14361251497069234",
+      "photo": [
+        {
+          "file_id": "AgACAgIAAxkBAAIBTWr_5ZYri7aoNdiA7FuqqJlweJKbAAIVGmsbp9n5S0WOB82lC7mdAQADAgADcwADPQQ",
+          "file_unique_id": "AQADFRprG6fZ-Ut4",
+          "file_size": 1591,
+          "width": 67,
+          "height": 90
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBTWr_5ZYri7aoNdiA7FuqqJlweJKbAAIVGmsbp9n5S0WOB82lC7mdAQADAgADbQADPQQ",
+          "file_unique_id": "AQADFRprG6fZ-Uty",
+          "file_size": 21224,
+          "width": 240,
+          "height": 320
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBTWr_5ZYri7aoNdiA7FuqqJlweJKbAAIVGmsbp9n5S0WOB82lC7mdAQADAgADeAADPQQ",
+          "file_unique_id": "AQADFRprG6fZ-Ut9",
+          "file_size": 83358,
+          "width": 600,
+          "height": 800
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBTWr_5ZYri7aoNdiA7FuqqJlweJKbAAIVGmsbp9n5S0WOB82lC7mdAQADAgADeQADPQQ",
+          "file_unique_id": "AQADFRprG6fZ-Ut-",
+          "file_size": 148283,
+          "width": 960,
+          "height": 1280
+        }
+      ]
+    }
+  },
+  {
+    "update_id": 296321860,
+    "message": {
+      "message_id": 373,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "hidden_user",
+        "sender_user_name": "Azizxon Yunusov",
+        "date": 1795089936
+      },
+      "forward_sender_name": "Azizxon Yunusov",
+      "forward_date": 1795089936,
+      "media_group_id": "14361251497069234",
+      "photo": [
+        {
+          "file_id": "AgACAgIAAxkBAAIBTmr_5Zect6zYhIRHdmYZ5t-5_ZSQAAIWGmsbp9n5Sx2w2SsLDYmXAQADAgADcwADPQQ",
+          "file_unique_id": "AQADFhprG6fZ-Ut4",
+          "file_size": 1438,
+          "width": 67,
+          "height": 90
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBTmr_5Zect6zYhIRHdmYZ5t-5_ZSQAAIWGmsbp9n5Sx2w2SsLDYmXAQADAgADbQADPQQ",
+          "file_unique_id": "AQADFhprG6fZ-Uty",
+          "file_size": 25412,
+          "width": 240,
+          "height": 320
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBTmr_5Zect6zYhIRHdmYZ5t-5_ZSQAAIWGmsbp9n5Sx2w2SsLDYmXAQADAgADeAADPQQ",
+          "file_unique_id": "AQADFhprG6fZ-Ut9",
+          "file_size": 116805,
+          "width": 600,
+          "height": 800
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBTmr_5Zect6zYhIRHdmYZ5t-5_ZSQAAIWGmsbp9n5Sx2w2SsLDYmXAQADAgADeQADPQQ",
+          "file_unique_id": "AQADFhprG6fZ-Ut-",
+          "file_size": 227440,
+          "width": 960,
+          "height": 1280
+        }
+      ]
+    }
+  },
+  {
+    "update_id": 296321861,
+    "message": {
+      "message_id": 374,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "hidden_user",
+        "sender_user_name": "Azizxon Yunusov",
+        "date": 1795089936
+      },
+      "forward_sender_name": "Azizxon Yunusov",
+      "forward_date": 1795089936,
+      "document": {
+        "file_name": "1ST ALTERNATIVE.pdf",
+        "mime_type": "application/pdf",
+        "file_id": "BQACAgIAAxkBAAIBT2r_5ZeMGT3OGN_yXlghalE0No4HAAJNpAAC9NH4SxKrvvVxW4FMPQQ",
+        "file_unique_id": "AgADTaQAAvTR-Es",
+        "file_size": 301581
+      },
+      "caption": "план погрузки"
+    }
+  },
+  {
+    "update_id": 296321862,
+    "message": {
+      "message_id": 375,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "hidden_user",
+        "sender_user_name": "Azizxon Yunusov",
+        "date": 1795089946
+      },
+      "forward_sender_name": "Azizxon Yunusov",
+      "forward_date": 1795089946,
+      "text": "срочно надо дать ставку"
+    }
+  },
+  {
+    "update_id": 296321863,
+    "message": {
+      "message_id": 376,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "hidden_user",
+        "sender_user_name": "Azizxon Yunusov",
+        "date": 1795090927
+      },
+      "forward_sender_name": "Azizxon Yunusov",
+      "forward_date": 1795090927,
+      "reply_to_message": {
+        "message_id": 375,
+        "from": {
+          "id": 8930092703,
+          "is_bot": false,
+          "first_name": "Abdulhakim",
+          "last_name": "Kurbanov",
+          "username": "LogisticsFortisway",
+          "language_code": "ru"
+        },
+        "chat": {
+          "id": 8930092703,
+          "first_name": "Abdulhakim",
+          "last_name": "Kurbanov",
+          "username": "LogisticsFortisway",
+          "type": "private"
+        },
+        "date": 1795156437,
+        "forward_origin": {
+          "type": "hidden_user",
+          "sender_user_name": "Azizxon Yunusov",
+          "date": 1795089946
+        },
+        "forward_sender_name": "Azizxon Yunusov",
+        "forward_date": 1795089946,
+        "text": "срочно надо дать ставку"
+      },
+      "text": "нужны турецкие авто перевозчик"
+    }
+  },
+  {
+    "update_id": 296321864,
+    "message": {
+      "message_id": 377,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "user",
+        "sender_user": {
+          "id": 8098694533,
+          "is_bot": false,
+          "first_name": "Мурод",
+          "last_name": "Каюмов",
+          "language_code": "ru"
+        },
+        "date": 1795090954
+      },
+      "forward_from": {
+        "id": 8098694533,
+        "is_bot": false,
+        "first_name": "Мурод",
+        "last_name": "Каюмов",
+        "language_code": "ru"
+      },
+      "forward_date": 1795090954,
+      "text": "Хорошо"
+    }
+  },
+  {
+    "update_id": 296321865,
+    "message": {
+      "message_id": 378,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "user",
+        "sender_user": {
+          "id": 8930092703,
+          "is_bot": false,
+          "first_name": "Abdulhakim",
+          "last_name": "Kurbanov",
+          "username": "LogisticsFortisway",
+          "language_code": "ru"
+        },
+        "date": 1795091378
+      },
+      "forward_from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "forward_date": 1795091378,
+      "reply_to_message": {
+        "message_id": 375,
+        "from": {
+          "id": 8930092703,
+          "is_bot": false,
+          "first_name": "Abdulhakim",
+          "last_name": "Kurbanov",
+          "username": "LogisticsFortisway",
+          "language_code": "ru"
+        },
+        "chat": {
+          "id": 8930092703,
+          "first_name": "Abdulhakim",
+          "last_name": "Kurbanov",
+          "username": "LogisticsFortisway",
+          "type": "private"
+        },
+        "date": 1795156437,
+        "forward_origin": {
+          "type": "hidden_user",
+          "sender_user_name": "Azizxon Yunusov",
+          "date": 1795089946
+        },
+        "forward_sender_name": "Azizxon Yunusov",
+        "forward_date": 1795089946,
+        "text": "срочно надо дать ставку"
+      },
+      "text": "Взал на обработку"
+    }
+  },
+  {
+    "update_id": 296321866,
+    "message": {
+      "message_id": 379,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "user",
+        "sender_user": {
+          "id": 8098694533,
+          "is_bot": false,
+          "first_name": "Мурод",
+          "last_name": "Каюмов",
+          "language_code": "ru"
+        },
+        "date": 1795099072
+      },
+      "forward_from": {
+        "id": 8098694533,
+        "is_bot": false,
+        "first_name": "Мурод",
+        "last_name": "Каюмов",
+        "language_code": "ru"
+      },
+      "forward_date": 1795099072,
+      "text": "@fortisway какой бюджет?",
+      "entities": [
+        {
+          "offset": 0,
+          "length": 10,
+          "type": "mention"
+        }
+      ]
+    }
+  },
+  {
+    "update_id": 296321867,
+    "message": {
+      "message_id": 380,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "hidden_user",
+        "sender_user_name": "АЗИЗХОН ЮНУСОВ",
+        "date": 1795099147
+      },
+      "forward_sender_name": "АЗИЗХОН ЮНУСОВ",
+      "forward_date": 1795099147,
+      "reply_to_message": {
+        "message_id": 379,
+        "from": {
+          "id": 8930092703,
+          "is_bot": false,
+          "first_name": "Abdulhakim",
+          "last_name": "Kurbanov",
+          "username": "LogisticsFortisway",
+          "language_code": "ru"
+        },
+        "chat": {
+          "id": 8930092703,
+          "first_name": "Abdulhakim",
+          "last_name": "Kurbanov",
+          "username": "LogisticsFortisway",
+          "type": "private"
+        },
+        "date": 1795156437,
+        "forward_origin": {
+          "type": "user",
+          "sender_user": {
+            "id": 8098694533,
+            "is_bot": false,
+            "first_name": "Мурод",
+            "last_name": "Каюмов",
+            "language_code": "ru"
+          },
+          "date": 1795099072
+        },
+        "forward_from": {
+          "id": 8098694533,
+          "is_bot": false,
+          "first_name": "Мурод",
+          "last_name": "Каюмов",
+          "language_code": "ru"
+        },
+        "forward_date": 1795099072,
+        "text": "@fortisway какой бюджет?",
+        "entities": [
+          {
+            "offset": 0,
+            "length": 10,
+            "type": "mention"
+          }
+        ]
+      },
+      "text": "предыдущий груз закрыли за 10 тыс $\nнам нужна цена 8800-9000$"
+    }
+  },
+  {
+    "update_id": 296321868,
+    "message": {
+      "message_id": 381,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "user",
+        "sender_user": {
+          "id": 8098694533,
+          "is_bot": false,
+          "first_name": "Мурод",
+          "last_name": "Каюмов",
+          "language_code": "ru"
+        },
+        "date": 1795099211
+      },
+      "forward_from": {
+        "id": 8098694533,
+        "is_bot": false,
+        "first_name": "Мурод",
+        "last_name": "Каюмов",
+        "language_code": "ru"
+      },
+      "forward_date": 1795099211,
+      "text": "Таких цень нету клиент врёт думаю"
+    }
+  },
+  {
+    "update_id": 296321869,
+    "message": {
+      "message_id": 382,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "hidden_user",
+        "sender_user_name": "АЗИЗХОН ЮНУСОВ",
+        "date": 1795099235
+      },
+      "forward_sender_name": "АЗИЗХОН ЮНУСОВ",
+      "forward_date": 1795099235,
+      "text": "вы можете получить КП от перевозчика?"
+    }
+  },
+  {
+    "update_id": 296321870,
+    "message": {
+      "message_id": 383,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "user",
+        "sender_user": {
+          "id": 8098694533,
+          "is_bot": false,
+          "first_name": "Мурод",
+          "last_name": "Каюмов",
+          "language_code": "ru"
+        },
+        "date": 1795099316
+      },
+      "forward_from": {
+        "id": 8098694533,
+        "is_bot": false,
+        "first_name": "Мурод",
+        "last_name": "Каюмов",
+        "language_code": "ru"
+      },
+      "forward_date": 1795099316,
+      "text": "Через Иран 11500$ время в пути примерно 20 дней"
+    }
+  },
+  {
+    "update_id": 296321871,
+    "message": {
+      "message_id": 384,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "user",
+        "sender_user": {
+          "id": 8098694533,
+          "is_bot": false,
+          "first_name": "Мурод",
+          "last_name": "Каюмов",
+          "language_code": "ru"
+        },
+        "date": 1795099358
+      },
+      "forward_from": {
+        "id": 8098694533,
+        "is_bot": false,
+        "first_name": "Мурод",
+        "last_name": "Каюмов",
+        "language_code": "ru"
+      },
+      "forward_date": 1795099358,
+      "reply_to_message": {
+        "message_id": 383,
+        "from": {
+          "id": 8930092703,
+          "is_bot": false,
+          "first_name": "Abdulhakim",
+          "last_name": "Kurbanov",
+          "username": "LogisticsFortisway",
+          "language_code": "ru"
+        },
+        "chat": {
+          "id": 8930092703,
+          "first_name": "Abdulhakim",
+          "last_name": "Kurbanov",
+          "username": "LogisticsFortisway",
+          "type": "private"
+        },
+        "date": 1795156437,
+        "forward_origin": {
+          "type": "user",
+          "sender_user": {
+            "id": 8098694533,
+            "is_bot": false,
+            "first_name": "Мурод",
+            "last_name": "Каюмов",
+            "language_code": "ru"
+          },
+          "date": 1795099316
+        },
+        "forward_from": {
+          "id": 8098694533,
+          "is_bot": false,
+          "first_name": "Мурод",
+          "last_name": "Каюмов",
+          "language_code": "ru"
+        },
+        "forward_date": 1795099316,
+        "text": "Через Иран 11500$ время в пути примерно 20 дней"
+      },
+      "text": "Это один перевозчик предлагает. Завтра ещё будет цены"
+    }
+  },
+  {
+    "update_id": 296321872,
+    "message": {
+      "message_id": 385,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "user",
+        "sender_user": {
+          "id": 8098694533,
+          "is_bot": false,
+          "first_name": "Мурод",
+          "last_name": "Каюмов",
+          "language_code": "ru"
+        },
+        "date": 1795099380
+      },
+      "forward_from": {
+        "id": 8098694533,
+        "is_bot": false,
+        "first_name": "Мурод",
+        "last_name": "Каюмов",
+        "language_code": "ru"
+      },
+      "forward_date": 1795099380,
+      "text": "Думаю клиент врёт"
+    }
+  },
+  {
+    "update_id": 296321873,
+    "message": {
+      "message_id": 386,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "user",
+        "sender_user": {
+          "id": 8098694533,
+          "is_bot": false,
+          "first_name": "Мурод",
+          "last_name": "Каюмов",
+          "language_code": "ru"
+        },
+        "date": 1795099402
+      },
+      "forward_from": {
+        "id": 8098694533,
+        "is_bot": false,
+        "first_name": "Мурод",
+        "last_name": "Каюмов",
+        "language_code": "ru"
+      },
+      "forward_date": 1795099402,
+      "reply_to_message": {
+        "message_id": 382,
+        "from": {
+          "id": 8930092703,
+          "is_bot": false,
+          "first_name": "Abdulhakim",
+          "last_name": "Kurbanov",
+          "username": "LogisticsFortisway",
+          "language_code": "ru"
+        },
+        "chat": {
+          "id": 8930092703,
+          "first_name": "Abdulhakim",
+          "last_name": "Kurbanov",
+          "username": "LogisticsFortisway",
+          "type": "private"
+        },
+        "date": 1795156437,
+        "forward_origin": {
+          "type": "hidden_user",
+          "sender_user_name": "АЗИЗХОН ЮНУСОВ",
+          "date": 1795099235
+        },
+        "forward_sender_name": "АЗИЗХОН ЮНУСОВ",
+        "forward_date": 1795099235,
+        "text": "вы можете получить КП от перевозчика?"
+      },
+      "text": "Можно"
+    }
+  },
+  {
+    "update_id": 296321874,
+    "message": {
+      "message_id": 387,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "hidden_user",
+        "sender_user_name": "АЗИЗХОН ЮНУСОВ",
+        "date": 1795099432
+      },
+      "forward_sender_name": "АЗИЗХОН ЮНУСОВ",
+      "forward_date": 1795099432,
+      "text": "+90 537 020 93 76 звать Акау контакты турк перевозчика надо писать запрос на турецком на ватсап\n\nКонтакты руководителя +90 534 240 90 94 звать Мемет аби. Надо писать на турецком в ватсап"
+    }
+  },
+  {
+    "update_id": 296321875,
+    "message": {
+      "message_id": 388,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "hidden_user",
+        "sender_user_name": "АЗИЗХОН ЮНУСОВ",
+        "date": 1795099469
+      },
+      "forward_sender_name": "АЗИЗХОН ЮНУСОВ",
+      "forward_date": 1795099469,
+      "text": "Хорошие цены дают, быстро привозят. Поговорите Мурад ака"
+    }
+  },
+  {
+    "update_id": 296321876,
+    "message": {
+      "message_id": 389,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "user",
+        "sender_user": {
+          "id": 8098694533,
+          "is_bot": false,
+          "first_name": "Мурод",
+          "last_name": "Каюмов",
+          "language_code": "ru"
+        },
+        "date": 1795099494
+      },
+      "forward_from": {
+        "id": 8098694533,
+        "is_bot": false,
+        "first_name": "Мурод",
+        "last_name": "Каюмов",
+        "language_code": "ru"
+      },
+      "forward_date": 1795099494,
+      "text": "Хорошо"
+    }
+  },
+  {
+    "update_id": 296321877,
+    "message": {
+      "message_id": 390,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "user",
+        "sender_user": {
+          "id": 8098694533,
+          "is_bot": false,
+          "first_name": "Мурод",
+          "last_name": "Каюмов",
+          "language_code": "ru"
+        },
+        "date": 1795099756
+      },
+      "forward_from": {
+        "id": 8098694533,
+        "is_bot": false,
+        "first_name": "Мурод",
+        "last_name": "Каюмов",
+        "language_code": "ru"
+      },
+      "forward_date": 1795099756,
+      "photo": [
+        {
+          "file_id": "AgACAgIAAxkBAAIBhmr_6dV9WoRWSKAke5nCz2BFDkflAAJlImsbNAr5S1qf0NpWxrOXAQADAgADcwADPQQ",
+          "file_unique_id": "AQADZSJrGzQK-Ut4",
+          "file_size": 998,
+          "width": 42,
+          "height": 90
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBhmr_6dV9WoRWSKAke5nCz2BFDkflAAJlImsbNAr5S1qf0NpWxrOXAQADAgADbQADPQQ",
+          "file_unique_id": "AQADZSJrGzQK-Uty",
+          "file_size": 16719,
+          "width": 148,
+          "height": 320
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBhmr_6dV9WoRWSKAke5nCz2BFDkflAAJlImsbNAr5S1qf0NpWxrOXAQADAgADeAADPQQ",
+          "file_unique_id": "AQADZSJrGzQK-Ut9",
+          "file_size": 74907,
+          "width": 369,
+          "height": 800
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBhmr_6dV9WoRWSKAke5nCz2BFDkflAAJlImsbNAr5S1qf0NpWxrOXAQADAgADeQADPQQ",
+          "file_unique_id": "AQADZSJrGzQK-Ut-",
+          "file_size": 130020,
+          "width": 591,
+          "height": 1280
+        }
+      ]
+    }
+  },
+  {
+    "update_id": 296321878,
+    "message": {
+      "message_id": 391,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "hidden_user",
+        "sender_user_name": "АЗИЗХОН ЮНУСОВ",
+        "date": 1795101245
+      },
+      "forward_sender_name": "АЗИЗХОН ЮНУСОВ",
+      "forward_date": 1795101245,
+      "voice": {
+        "duration": 32,
+        "mime_type": "audio/ogg",
+        "file_id": "AwACAgIAAxkBAAIBh2r_6dXQOtS5vdxZojGJ-HKPEO7zAALKqwACNAr5S9I5zu1QX5dUPQQ",
+        "file_unique_id": "AgADyqsAAjQK-Us",
+        "file_size": 125298
+      }
+    }
+  },
+  {
+    "update_id": 296321879,
+    "message": {
+      "message_id": 392,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "user",
+        "sender_user": {
+          "id": 8098694533,
+          "is_bot": false,
+          "first_name": "Мурод",
+          "last_name": "Каюмов",
+          "language_code": "ru"
+        },
+        "date": 1795101300
+      },
+      "forward_from": {
+        "id": 8098694533,
+        "is_bot": false,
+        "first_name": "Мурод",
+        "last_name": "Каюмов",
+        "language_code": "ru"
+      },
+      "forward_date": 1795101300,
+      "text": "Ок"
+    }
+  },
+  {
+    "update_id": 296321880,
+    "message": {
+      "message_id": 393,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "hidden_user",
+        "sender_user_name": "АЗИЗХОН ЮНУСОВ",
+        "date": 1795101615
+      },
+      "forward_sender_name": "АЗИЗХОН ЮНУСОВ",
+      "forward_date": 1795101615,
+      "voice": {
+        "duration": 39,
+        "mime_type": "audio/ogg",
+        "file_id": "AwACAgIAAxkBAAIBiWr_6dWtEnT-8VHJjV_qI716OvZAAALiqwACNAr5S5cjIfBiZTNKPQQ",
+        "file_unique_id": "AgAD4qsAAjQK-Us",
+        "file_size": 149943
+      }
+    }
+  },
+  {
+    "update_id": 296321881,
+    "message": {
+      "message_id": 394,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "user",
+        "sender_user": {
+          "id": 8098694533,
+          "is_bot": false,
+          "first_name": "Мурод",
+          "last_name": "Каюмов",
+          "language_code": "ru"
+        },
+        "date": 1795101708
+      },
+      "forward_from": {
+        "id": 8098694533,
+        "is_bot": false,
+        "first_name": "Мурод",
+        "last_name": "Каюмов",
+        "language_code": "ru"
+      },
+      "forward_date": 1795101708,
+      "media_group_id": "14361251497069402",
+      "photo": [
+        {
+          "file_id": "AgACAgIAAxkBAAIBimr_6dVYB78HRrRVmEfjbEjsdV-wAAKvImsbNAr5SzGpyscOcLrsAQADAgADcwADPQQ",
+          "file_unique_id": "AQADryJrGzQK-Ut4",
+          "file_size": 1095,
+          "width": 42,
+          "height": 90
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBimr_6dVYB78HRrRVmEfjbEjsdV-wAAKvImsbNAr5SzGpyscOcLrsAQADAgADbQADPQQ",
+          "file_unique_id": "AQADryJrGzQK-Uty",
+          "file_size": 16447,
+          "width": 148,
+          "height": 320
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBimr_6dVYB78HRrRVmEfjbEjsdV-wAAKvImsbNAr5SzGpyscOcLrsAQADAgADeAADPQQ",
+          "file_unique_id": "AQADryJrGzQK-Ut9",
+          "file_size": 71415,
+          "width": 369,
+          "height": 800
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBimr_6dVYB78HRrRVmEfjbEjsdV-wAAKvImsbNAr5SzGpyscOcLrsAQADAgADeQADPQQ",
+          "file_unique_id": "AQADryJrGzQK-Ut-",
+          "file_size": 125141,
+          "width": 591,
+          "height": 1280
+        }
+      ]
+    }
+  },
+  {
+    "update_id": 296321882,
+    "message": {
+      "message_id": 395,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "user",
+        "sender_user": {
+          "id": 8098694533,
+          "is_bot": false,
+          "first_name": "Мурод",
+          "last_name": "Каюмов",
+          "language_code": "ru"
+        },
+        "date": 1795101708
+      },
+      "forward_from": {
+        "id": 8098694533,
+        "is_bot": false,
+        "first_name": "Мурод",
+        "last_name": "Каюмов",
+        "language_code": "ru"
+      },
+      "forward_date": 1795101708,
+      "media_group_id": "14361251497069402",
+      "photo": [
+        {
+          "file_id": "AgACAgIAAxkBAAIBi2r_6dWeYEfhxgr_B4cjW1shY6lYAAKwImsbNAr5S4owA1NYIPtuAQADAgADcwADPQQ",
+          "file_unique_id": "AQADsCJrGzQK-Ut4",
+          "file_size": 1101,
+          "width": 42,
+          "height": 90
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBi2r_6dWeYEfhxgr_B4cjW1shY6lYAAKwImsbNAr5S4owA1NYIPtuAQADAgADbQADPQQ",
+          "file_unique_id": "AQADsCJrGzQK-Uty",
+          "file_size": 16526,
+          "width": 148,
+          "height": 320
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBi2r_6dWeYEfhxgr_B4cjW1shY6lYAAKwImsbNAr5S4owA1NYIPtuAQADAgADeAADPQQ",
+          "file_unique_id": "AQADsCJrGzQK-Ut9",
+          "file_size": 69503,
+          "width": 369,
+          "height": 800
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBi2r_6dWeYEfhxgr_B4cjW1shY6lYAAKwImsbNAr5S4owA1NYIPtuAQADAgADeQADPQQ",
+          "file_unique_id": "AQADsCJrGzQK-Ut-",
+          "file_size": 118669,
+          "width": 591,
+          "height": 1280
+        }
+      ]
+    }
+  },
+  {
+    "update_id": 296321883,
+    "message": {
+      "message_id": 396,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "user",
+        "sender_user": {
+          "id": 8930092703,
+          "is_bot": false,
+          "first_name": "Abdulhakim",
+          "last_name": "Kurbanov",
+          "username": "LogisticsFortisway",
+          "language_code": "ru"
+        },
+        "date": 1795145629
+      },
+      "forward_from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "forward_date": 1795145629,
+      "sticker": {
+        "width": 512,
+        "height": 250,
+        "emoji": "😀",
+        "set_name": "UzGaplar",
+        "is_animated": false,
+        "is_video": false,
+        "type": "regular",
+        "thumbnail": {
+          "file_id": "AAMCBAADGQEAAgGMav_p1ezVrpTmY5qe2-eOCj5ZQaUAAvIJAAIRlWFS9FXrtLS5FPkBAAdtAAM9BA",
+          "file_unique_id": "AQAD8gkAAhGVYVJy",
+          "file_size": 26896,
+          "width": 320,
+          "height": 156
+        },
+        "thumb": {
+          "file_id": "AAMCBAADGQEAAgGMav_p1ezVrpTmY5qe2-eOCj5ZQaUAAvIJAAIRlWFS9FXrtLS5FPkBAAdtAAM9BA",
+          "file_unique_id": "AQAD8gkAAhGVYVJy",
+          "file_size": 26896,
+          "width": 320,
+          "height": 156
+        },
+        "file_id": "CAACAgQAAxkBAAIBjGr_6dXs1a6U5mOantvnjgo-WUGlAALyCQACEZVhUvRV67S0uRT5PQQ",
+        "file_unique_id": "AgAD8gkAAhGVYVI",
+        "file_size": 52494
+      }
+    }
+  },
+  {
+    "update_id": 296321884,
+    "message": {
+      "message_id": 397,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "user",
+        "sender_user": {
+          "id": 8930092703,
+          "is_bot": false,
+          "first_name": "Abdulhakim",
+          "last_name": "Kurbanov",
+          "username": "LogisticsFortisway",
+          "language_code": "ru"
+        },
+        "date": 1795145664
+      },
+      "forward_from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "forward_date": 1795145664,
+      "reply_to_message": {
+        "message_id": 393,
+        "from": {
+          "id": 8930092703,
+          "is_bot": false,
+          "first_name": "Abdulhakim",
+          "last_name": "Kurbanov",
+          "username": "LogisticsFortisway",
+          "language_code": "ru"
+        },
+        "chat": {
+          "id": 8930092703,
+          "first_name": "Abdulhakim",
+          "last_name": "Kurbanov",
+          "username": "LogisticsFortisway",
+          "type": "private"
+        },
+        "date": 1795156437,
+        "forward_origin": {
+          "type": "hidden_user",
+          "sender_user_name": "АЗИЗХОН ЮНУСОВ",
+          "date": 1795101615
+        },
+        "forward_sender_name": "АЗИЗХОН ЮНУСОВ",
+        "forward_date": 1795101615,
+        "voice": {
+          "duration": 39,
+          "mime_type": "audio/ogg",
+          "file_id": "AwACAgIAAxkBAAIBiWr_6dWtEnT-8VHJjV_qI716OvZAAALiqwACNAr5S5cjIfBiZTNKPQQ",
+          "file_unique_id": "AgAD4qsAAjQK-Us",
+          "file_size": 149943
+        }
+      },
+      "text": "Хоп булади бугун обедларга нарх беришади"
+    }
+  },
+  {
+    "update_id": 296321885,
+    "message": {
+      "message_id": 398,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "hidden_user",
+        "sender_user_name": "АЗИЗХОН ЮНУСОВ",
+        "date": 1795148469
+      },
+      "forward_sender_name": "АЗИЗХОН ЮНУСОВ",
+      "forward_date": 1795148469,
+      "text": "3 та СУВ ЎТМАЙДИГАН тент ёки изотерма/реф. юк тайор нарх бериш керак\n\nМаршрут: Тошкент - Борхен (Германия) \n\nНаименование: Бытовая химия (без АДР) \n\nУпаковка: Паллеты 29-30 шт"
+    }
+  },
+  {
+    "update_id": 296321886,
+    "message": {
+      "message_id": 399,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "hidden_user",
+        "sender_user_name": "АЗИЗХОН ЮНУСОВ",
+        "date": 1795148525
+      },
+      "forward_sender_name": "АЗИЗХОН ЮНУСОВ",
+      "forward_date": 1795148525,
+      "text": "23-24.11.2026 \nFargona -Poland \nТип груза: Цветы\nВес груза: 10 тон \nТранспорт Реф +2\nСпособ оплаты: Нал\nТаргетированная цена: запрос\n10 tonna\nЦветы\n2 та реф"
+    }
+  },
+  {
+    "update_id": 296321887,
+    "message": {
+      "message_id": 400,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru"
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795156437,
+      "forward_origin": {
+        "type": "user",
+        "sender_user": {
+          "id": 8098694533,
+          "is_bot": false,
+          "first_name": "Мурод",
+          "last_name": "Каюмов",
+          "language_code": "ru"
+        },
+        "date": 1795151756
+      },
+      "forward_from": {
+        "id": 8098694533,
+        "is_bot": false,
+        "first_name": "Мурод",
+        "last_name": "Каюмов",
+        "language_code": "ru"
+      },
+      "forward_date": 1795151756,
+      "reply_to_message": {
+        "message_id": 399,
+        "from": {
+          "id": 8930092703,
+          "is_bot": false,
+          "first_name": "Abdulhakim",
+          "last_name": "Kurbanov",
+          "username": "LogisticsFortisway",
+          "language_code": "ru"
+        },
+        "chat": {
+          "id": 8930092703,
+          "first_name": "Abdulhakim",
+          "last_name": "Kurbanov",
+          "username": "LogisticsFortisway",
+          "type": "private"
+        },
+        "date": 1795156437,
+        "forward_origin": {
+          "type": "hidden_user",
+          "sender_user_name": "АЗИЗХОН ЮНУСОВ",
+          "date": 1795148525
+        },
+        "forward_sender_name": "АЗИЗХОН ЮНУСОВ",
+        "forward_date": 1795148525,
+        "text": "23-24.11.2026 \nFargona -Poland \nТип груза: Цветы\nВес груза: 10 тон \nТранспорт Реф +2\nСпособ оплаты: Нал\nТаргетированная цена: запрос\n10 tonna\nЦветы\n2 та реф"
+      },
+      "text": "Хорошо взял на обработку"
+    }
+  },
+  {
+    "update_id": 296321888,
+    "message": {
+      "message_id": 401,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru",
+        "is_premium": true
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795157262,
+      "media_group_id": "14361258098478210",
+      "photo": [
+        {
+          "file_id": "AgACAgIAAxkBAAIBkWr_7Q593C36RvxL2ZxoPPP83lp9AAIqHWsbvv8BSOb44pv6mq-nAQADAgADcwADPQQ",
+          "file_unique_id": "AQADKh1rG77_AUh4",
+          "file_size": 1170,
+          "width": 42,
+          "height": 90
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBkWr_7Q593C36RvxL2ZxoPPP83lp9AAIqHWsbvv8BSOb44pv6mq-nAQADAgADbQADPQQ",
+          "file_unique_id": "AQADKh1rG77_AUhy",
+          "file_size": 16738,
+          "width": 151,
+          "height": 320
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBkWr_7Q593C36RvxL2ZxoPPP83lp9AAIqHWsbvv8BSOb44pv6mq-nAQADAgADeAADPQQ",
+          "file_unique_id": "AQADKh1rG77_AUh9",
+          "file_size": 66940,
+          "width": 378,
+          "height": 800
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBkWr_7Q593C36RvxL2ZxoPPP83lp9AAIqHWsbvv8BSOb44pv6mq-nAQADAgADeQADPQQ",
+          "file_unique_id": "AQADKh1rG77_AUh-",
+          "file_size": 142563,
+          "width": 605,
+          "height": 1280
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBkWr_7Q593C36RvxL2ZxoPPP83lp9AAIqHWsbvv8BSOb44pv6mq-nAQADAgADdwADPQQ",
+          "file_unique_id": "AQADKh1rG77_AUh8",
+          "file_size": 469998,
+          "width": 1211,
+          "height": 2560
+        }
+      ]
+    }
+  },
+  {
+    "update_id": 296321889,
+    "message": {
+      "message_id": 402,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru",
+        "is_premium": true
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795157262,
+      "media_group_id": "14361258098478210",
+      "photo": [
+        {
+          "file_id": "AgACAgIAAxkBAAIBkmr_7Q50EDh9jiqIfDzsVsIhFaNjAAIrHWsbvv8BSIIuWbe9qaIyAQADAgADcwADPQQ",
+          "file_unique_id": "AQADKx1rG77_AUh4",
+          "file_size": 1128,
+          "width": 42,
+          "height": 90
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBkmr_7Q50EDh9jiqIfDzsVsIhFaNjAAIrHWsbvv8BSIIuWbe9qaIyAQADAgADbQADPQQ",
+          "file_unique_id": "AQADKx1rG77_AUhy",
+          "file_size": 14520,
+          "width": 151,
+          "height": 320
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBkmr_7Q50EDh9jiqIfDzsVsIhFaNjAAIrHWsbvv8BSIIuWbe9qaIyAQADAgADeAADPQQ",
+          "file_unique_id": "AQADKx1rG77_AUh9",
+          "file_size": 61027,
+          "width": 378,
+          "height": 800
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBkmr_7Q50EDh9jiqIfDzsVsIhFaNjAAIrHWsbvv8BSIIuWbe9qaIyAQADAgADeQADPQQ",
+          "file_unique_id": "AQADKx1rG77_AUh-",
+          "file_size": 133155,
+          "width": 605,
+          "height": 1280
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBkmr_7Q50EDh9jiqIfDzsVsIhFaNjAAIrHWsbvv8BSIIuWbe9qaIyAQADAgADdwADPQQ",
+          "file_unique_id": "AQADKx1rG77_AUh8",
+          "file_size": 447982,
+          "width": 1211,
+          "height": 2560
+        }
+      ]
+    }
+  },
+  {
+    "update_id": 296321890,
+    "message": {
+      "message_id": 403,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru",
+        "is_premium": true
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795157262,
+      "media_group_id": "14361258098478210",
+      "photo": [
+        {
+          "file_id": "AgACAgIAAxkBAAIBk2r_7Q4RFH9oOQNkT7MSkjvs4XuwAAIsHWsbvv8BSMWOmrxetQrAAQADAgADcwADPQQ",
+          "file_unique_id": "AQADLB1rG77_AUh4",
+          "file_size": 1140,
+          "width": 42,
+          "height": 90
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBk2r_7Q4RFH9oOQNkT7MSkjvs4XuwAAIsHWsbvv8BSMWOmrxetQrAAQADAgADbQADPQQ",
+          "file_unique_id": "AQADLB1rG77_AUhy",
+          "file_size": 14228,
+          "width": 151,
+          "height": 320
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBk2r_7Q4RFH9oOQNkT7MSkjvs4XuwAAIsHWsbvv8BSMWOmrxetQrAAQADAgADeAADPQQ",
+          "file_unique_id": "AQADLB1rG77_AUh9",
+          "file_size": 59870,
+          "width": 378,
+          "height": 800
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBk2r_7Q4RFH9oOQNkT7MSkjvs4XuwAAIsHWsbvv8BSMWOmrxetQrAAQADAgADeQADPQQ",
+          "file_unique_id": "AQADLB1rG77_AUh-",
+          "file_size": 134407,
+          "width": 605,
+          "height": 1280
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBk2r_7Q4RFH9oOQNkT7MSkjvs4XuwAAIsHWsbvv8BSMWOmrxetQrAAQADAgADdwADPQQ",
+          "file_unique_id": "AQADLB1rG77_AUh8",
+          "file_size": 441026,
+          "width": 1211,
+          "height": 2560
+        }
+      ]
+    }
+  },
+  {
+    "update_id": 296321891,
+    "message": {
+      "message_id": 404,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru",
+        "is_premium": true
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795157262,
+      "media_group_id": "14361258098478210",
+      "photo": [
+        {
+          "file_id": "AgACAgIAAxkBAAIBlGr_7Q69xE3Om13A1EUOhAUs9No6AAItHWsbvv8BSOEv5lgIq9k0AQADAgADcwADPQQ",
+          "file_unique_id": "AQADLR1rG77_AUh4",
+          "file_size": 1133,
+          "width": 42,
+          "height": 90
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBlGr_7Q69xE3Om13A1EUOhAUs9No6AAItHWsbvv8BSOEv5lgIq9k0AQADAgADbQADPQQ",
+          "file_unique_id": "AQADLR1rG77_AUhy",
+          "file_size": 14455,
+          "width": 151,
+          "height": 320
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBlGr_7Q69xE3Om13A1EUOhAUs9No6AAItHWsbvv8BSOEv5lgIq9k0AQADAgADeAADPQQ",
+          "file_unique_id": "AQADLR1rG77_AUh9",
+          "file_size": 58760,
+          "width": 378,
+          "height": 800
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBlGr_7Q69xE3Om13A1EUOhAUs9No6AAItHWsbvv8BSOEv5lgIq9k0AQADAgADeQADPQQ",
+          "file_unique_id": "AQADLR1rG77_AUh-",
+          "file_size": 125387,
+          "width": 605,
+          "height": 1280
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBlGr_7Q69xE3Om13A1EUOhAUs9No6AAItHWsbvv8BSOEv5lgIq9k0AQADAgADdwADPQQ",
+          "file_unique_id": "AQADLR1rG77_AUh8",
+          "file_size": 412434,
+          "width": 1211,
+          "height": 2560
+        }
+      ]
+    }
+  },
+  {
+    "update_id": 296321892,
+    "message": {
+      "message_id": 405,
+      "from": {
+        "id": 8930092703,
+        "is_bot": false,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "language_code": "ru",
+        "is_premium": true
+      },
+      "chat": {
+        "id": 8930092703,
+        "first_name": "Abdulhakim",
+        "last_name": "Kurbanov",
+        "username": "LogisticsFortisway",
+        "type": "private"
+      },
+      "date": 1795157262,
+      "media_group_id": "14361258098478210",
+      "photo": [
+        {
+          "file_id": "AgACAgIAAxkBAAIBlWr_7Q4HilEMMdbSu2GIDrm4QS_dAAIuHWsbvv8BSItte_AkOaEGAQADAgADcwADPQQ",
+          "file_unique_id": "AQADLh1rG77_AUh4",
+          "file_size": 1116,
+          "width": 42,
+          "height": 90
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBlWr_7Q4HilEMMdbSu2GIDrm4QS_dAAIuHWsbvv8BSItte_AkOaEGAQADAgADbQADPQQ",
+          "file_unique_id": "AQADLh1rG77_AUhy",
+          "file_size": 15835,
+          "width": 151,
+          "height": 320
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBlWr_7Q4HilEMMdbSu2GIDrm4QS_dAAIuHWsbvv8BSItte_AkOaEGAQADAgADeAADPQQ",
+          "file_unique_id": "AQADLh1rG77_AUh9",
+          "file_size": 71515,
+          "width": 378,
+          "height": 800
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBlWr_7Q4HilEMMdbSu2GIDrm4QS_dAAIuHWsbvv8BSItte_AkOaEGAQADAgADeQADPQQ",
+          "file_unique_id": "AQADLh1rG77_AUh-",
+          "file_size": 156286,
+          "width": 605,
+          "height": 1280
+        },
+        {
+          "file_id": "AgACAgIAAxkBAAIBlWr_7Q4HilEMMdbSu2GIDrm4QS_dAAIuHWsbvv8BSItte_AkOaEGAQADAgADdwADPQQ",
+          "file_unique_id": "AQADLh1rG77_AUh8",
+          "file_size": 497747,
+          "width": 1211,
+          "height": 2560
+        }
+      ]
+    }
+  }
+]

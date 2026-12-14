@@ -53,6 +53,7 @@ from scripts.config import get_bot_config, SecurityGuard
 from scripts.library_storage import LibraryStorage
 from scripts.geo_classifier import classify_message
 from scripts.telegram_client import TelegramClient
+from scripts.create_crm_request import create_crm_lead
 
 COUNTRY_FLAGS = {
     "Польша": "🇵🇱",
@@ -153,6 +154,12 @@ class LibrarianRouter:
         if text.startswith("/catalog") or text.startswith("/last") or lower in ("каталог", "последние"):
             return self._handle_last()
 
+        # CRM Lead Creation ("/crm ...", "в срм ...", "crm ...")
+        for crm_prefix in ("/crm", "в срм", "в crm", "срм:", "crm:"):
+            if lower.startswith(crm_prefix):
+                lead_text = text[len(crm_prefix):].strip(" :;\n")
+                return self._handle_crm_lead(lead_text)
+
         # Search Query ("найди ...", "покажи ...", "где ...", "? ...", "/find ...")
         is_search = False
         search_query = text
@@ -167,6 +174,23 @@ class LibrarianRouter:
 
         # INTAKE FLOW: Save new item to 3-tier library and auto-delete original user message
         return self._handle_intake(msg)
+
+    def _handle_crm_lead(self, lead_text: str) -> str:
+        if not lead_text:
+            return "⚠️ Укажите данные лида после команды, например:\n`/crm Ташкент - Германия, текстиль 22т, $8000`"
+        res = create_crm_lead(lead_text)
+        if res.get("ok"):
+            parsed = res.get("parsed", {})
+            return (
+                f"✅ *Заявка создана в CargoFlow:* `{res['number']}`\n"
+                f"• Маршрут: {parsed.get('direction', '—')}\n"
+                f"• Открыть: {res['url']}"
+            )
+        return (
+            f"⚠️ *Лид сохранён локально (ошибка CRM: `{res.get('error_code', 'ERR')}`)*\n"
+            f"• Причина: {res.get('error', 'Неизвестная ошибка')}\n"
+            f"• Локальная запись в базе: `#{res.get('task_id')}`"
+        )
 
     def _handle_help(self) -> str:
         return (
